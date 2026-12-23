@@ -82,16 +82,19 @@
 
 <div align="center">
 
-  <a href="https://github.com/VitorSantosPereira">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
+  <p>
+    <strong>Email:</strong>
+    <a href="mailto:Vitorsantospereiranovo@gmail.com">
+      Vitorsantospereiranovo@gmail.com
+    </a>
+  </p>
 
   <a href="https://www.linkedin.com/in/vitorsantos-sc/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 
-  <a href="mailto:Vitorsantospereiranovo@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  <a href="https://github.com/VitorSantosPereira">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 
 </div>
